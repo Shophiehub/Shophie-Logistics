@@ -1,0 +1,62 @@
+/* Custom Brand Variables */
+:root {
+    --primary-bg: #2D2430;
+    --accent-orange: #F9A826;
+    --off-white: #F7F7F7;
+    --transition-speed: 0.4s;
+}
+
+/* Base resets for a cleaner look */
+body {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* Navbar Scroll Effect Logic */
+.navbar {
+    transition: background-color var(--transition-speed) ease, 
+                padding var(--transition-speed) ease, 
+                box-shadow var(--transition-speed) ease;
+}
+
+/* This class is toggled via JavaScript */
+.nav-scrolled {
+    background-color: #ffffff !important;
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.nav-scrolled .nav-link {
+    color: var(--primary-bg) !important;
+}
+
+.nav-scrolled .logo-text {
+    color: var(--primary-bg) !important;
+}
+
+/* Decorative Hero Element */
+.hero-illustration-bg {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-illustration-bg::before {
+    content: '';
+    position: absolute;
+    width: 120%;
+    height: 120%;
+    background: radial-gradient(circle, rgba(249, 168, 38, 0.1) 0%, transparent 70%);
+    top: -10%;
+    left: -10%;
+    z-index: -1;
+}
+
+/* Service Card Hover States */
+.service-card {
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
